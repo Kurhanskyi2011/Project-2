@@ -1,0 +1,88 @@
+ *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: "Inconsolata", monospace;
+      line-height: 1.6;
+    }
+
+
+body{
+      background:#f2f2f2;
+      color:#222;
+    }
+
+
+header{
+      background:#333;
+      color:white;
+      padding:20px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+nav a:hover{
+      color:#b6a868;
+    }
+
+#about{
+      background:white;
+      margin:40px;
+      padding:40px;
+      border-radius:20px;
+    }
+
+#about h2{
+      margin-bottom:20px;
+      color:#333;
+    }
+
+#about p{
+      line-height:1.7;
+      font-size:18px;
+      background: #ada16c;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 15px;
+    }
+
+
+.my-skills{
+      margin:40px;
+      padding:40px;
+      background:white;
+      border-radius:20px;
+    }
+
+.my-skills h2{
+      margin-bottom:20px;
+    }
+
+.my-skills-list{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+.my-skills{
+      background:#ada16c;
+      color:white;
+      padding:15px 25px;
+      border-radius:15px;
+    }
+main h2{
+      margin-bottom:20px;
+      color:#333; 
+      background:white;
+      margin:40px;
+      padding:40px;
+      border-radius:20px;
+}
